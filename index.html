@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Catálogo de mosaicos y pisos artesanales de La Mera Fábrica en Mosaicos."
+    />
+    <title>La Mera Fábrica en Mosaicos | Catálogo de Mosaicos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="navbar" aria-label="Navegación principal">
+        <a class="brand" href="#top" aria-label="La Mera Fábrica en Mosaicos">
+          <span class="brand-logo">
+            <img src="assets/logo/ladrillera-logo.jpg" alt="Logo La Mera Fábrica en Mosaicos" />
+          </span>
+          <span class="brand-copy">
+            <strong>La Mera Fábrica en Mosaicos</strong>
+          </span>
+        </a>
+
+        <a class="btn btn-small btn-whatsapp nav-quote" id="headerWhatsapp" href="#" target="_blank" rel="noopener">
+          <img class="whatsapp-icon" src="assets/icons/wa_icono.png" alt="" aria-hidden="true" />
+          Cotizar por WhatsApp
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="catalog-section section-wrap" id="catalogo" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <p class="eyebrow">Catálogo</p>
+          <h2 id="catalog-title">Colección de mosaicos</h2>
+          <p>
+            Filtra por estilo o busca por nombre o categoría.
+          </p>
+        </div>
+
+        <div class="catalog-tools" id="categorias">
+          <div class="category-filter" id="categoryFilter" aria-label="Filtros por categoría"></div>
+          <label class="search-box" for="searchInput">
+            <span>Buscar</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Ej. granito rojo, maya, palmera..."
+              autocomplete="off"
+            />
+          </label>
+        </div>
+
+        <div class="catalog-meta">
+          <span id="resultsCount">0 productos</span>
+          <button class="link-button" id="clearFilters" type="button">Limpiar filtros</button>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <strong>No encontramos productos con esos filtros.</strong>
+          <p>Prueba otra categoría o una búsqueda más corta.</p>
+        </div>
+      </section>
+
+      <section class="contact-section section-band" id="contacto" aria-labelledby="contact-title">
+        <div class="contact-content">
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contact-title">La Mera Fábrica en Mosaicos</h2>
+          <p>
+            Contáctanos para cotizaciones, disponibilidad y pedidos personalizados.
+          </p>
+          <a class="btn btn-whatsapp" id="contactWhatsapp" href="#" target="_blank" rel="noopener">
+            <img class="whatsapp-icon" src="assets/icons/wa_icono.png" alt="" aria-hidden="true" />
+            Cotizar por WhatsApp
+          </a>
+        </div>
+        <div class="contact-details">
+          <div>
+            <span>Ubicación</span>
+            <strong>Carretera Panamericana 200 metros antes de Parque El Garrobo, contiguo a Restaurante El Carretón.</strong>
+          </div>
+          <div>
+            <span>Horario</span>
+            <strong>Lunes a viernes de 8:00 a. m. a 4:00 p. m. Sábados de 8:00 a. m. a 12:00 m.</strong>
+          </div>
+        </div>
+        <div class="map-card" aria-label="Mapa de ubicación de La Mera Fábrica en Mosaicos">
+          <iframe
+            title="Mapa de ubicación de La Mera Fábrica en Mosaicos"
+            src="https://maps.google.com/maps?q=13.5435278,-87.4818889&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <a
+            class="map-open"
+            href="https://www.google.com/maps/search/?api=1&query=13.5435278,-87.4818889"
+            target="_blank"
+            rel="noopener"
+          >
+            Abrir en Google Maps
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <img src="assets/logo/ladrillera-logo.jpg" alt="Logo La Mera Fábrica en Mosaicos" />
+        <div>
+          <strong>La Mera Fábrica en Mosaicos</strong>
+        </div>
+      </div>
+      <p>
+        <span id="currentYear"></span> La Mera Fábrica en Mosaicos. Todos los derechos reservados.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
